@@ -1,0 +1,9 @@
+LETAKKAN 5 FILE VIDEO MP4 DARI C:\Users\BataraKresna\Downloads\photo_couple_wrapped\ DI FOLDER INI:
+
+- WhatsApp Video 2026-12-25 at 02.36.12 (1).mp4
+- WhatsApp Video 2026-12-25 at 02.36.12 (2).mp4
+- WhatsApp Video 2026-12-25 at 02.36.12 (3).mp4
+- WhatsApp Video 2026-12-25 at 02.36.12.mp4
+- WhatsApp Video 2026-12-25 at 02.40.09.mp4
+
+Pastikan nama file persis sama (atau jalankan SALIN_VIDEO.bat di folder utama).
